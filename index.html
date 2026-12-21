@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b18">
+  <title>DISCORD HUB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-icon">D</div>
+      <div>
+        <h2>DISCORD HUB</h2>
+        <small>ALL YOUR DISCORD TOOLS</small>
+      </div>
+    </div>
+
+    <div class="menu-title" data-en="MAIN MENU" data-ar="القائمة الرئيسية">MAIN MENU</div>
+
+    <nav>
+      <button class="nav-btn active" data-page="home">🏠 <span data-en="Dashboard" data-ar="الرئيسية">Dashboard</span></button>
+      <button class="nav-btn" data-page="servers">🖥️ <span data-en="Server Manager" data-ar="إدارة السيرفرات">Server Manager</span></button>
+      <button class="nav-btn" data-page="bots">🤖 <span data-en="Bot Builder" data-ar="صانع البوتات">Bot Builder</span></button>
+      <button class="nav-btn" data-page="security">🛡️ <span data-en="Security" data-ar="الحماية">Security</span></button>
+      <button class="nav-btn" data-page="gaming">🎮 <span data-en="Gaming" data-ar="الألعاب والمسابقات">Gaming</span></button>
+      <button class="nav-btn" data-page="analytics">📊 <span data-en="Analytics" data-ar="الإحصائيات">Analytics</span></button>
+      <button class="nav-btn" data-page="templates">📚 <span data-en="Templates" data-ar="القوالب">Templates</span></button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <button class="nav-btn" id="languageBtn">🌐 العربية / English</button>
+<button class="nav-btn" id="openAuthBtn">
+  🔐 Login / Register
+</button>
+
+<button class="nav-btn" id="logoutBtn" hidden>
+  🚪 Logout
+</button>
+      <div class="user-mini">
+        <div class="avatar" id="userAvatar">U</div>
+        <div>
+          <strong id="userName">Guest User</strong>
+          <small id="userStatus" data-en="Not connected" data-ar="غير متصل">Not connected</small>
+        </div>
+      </div>
+
+      <button class="nav-btn" id="openAuthBtn">
+        🔐 <span data-en="Login / Register" data-ar="دخول / تسجيل">Login / Register</span>
+      </button>
+
+      <button class="nav-btn" id="logoutBtn" hidden>
+        🚪 <span data-en="Logout" data-ar="تسجيل الخروج">Logout</span>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle">☰</button>
+
+      <div>
+        <strong>DISCORD HUB</strong>
+        <small data-en="Your Discord control center" data-ar="مركز التحكم الخاص بك في ديسكورد">
+          Your Discord control center
+        </small>
+      </div>
+
+      <button class="connect-btn" id="connectBtn">
+        <span>●</span>
+        <span data-en="Connect Discord" data-ar="ربط ديسكورد">Connect Discord</span>
+      </button>
+    </header>
+
+    <section id="content">
+
+      <div class="welcome">
+        <div>
+          <span class="eyebrow">WELCOME TO DISCORD HUB</span>
+          <h1 data-en="Your Discord Universe" data-ar="عالم ديسكورد الخاص بك">Your Discord Universe</h1>
+          <p data-en="Manage your communities with powerful tools." data-ar="أدر مجتمعاتك باستخدام أدوات متكاملة.">
+            Manage your communities with powerful tools.
+          </p>
+        </div>
+        <div class="welcome-icon">✦</div>
+      </div>
+
+      <div class="section-heading">
+        <h2 data-en="Your Tools" data-ar="أدواتك">Your Tools</h2>
+        <span data-en="6 available sections" data-ar="6 أقسام متاحة">6 available sections</span>
+      </div>
+
+      <div class="tools-grid">
+
+        <article class="tool-card" data-target="servers">
+          <div class="tool-icon">🖥️</div>
+          <h3 data-en="Server Manager" data-ar="إدارة السيرفرات">Server Manager</h3>
+          <p data-en="Manage your Discord communities." data-ar="إدارة سيرفراتك ومجتمعاتك.">Manage your Discord communities.</p>
+          <span class="open-link" data-en="Open section →" data-ar="فتح القسم ←">Open section →</span>
+        </article>
+
+        <article class="tool-card" data-target="bots">
+          <div class="tool-icon">🤖</div>
+          <h3 data-en="Bot Builder" data-ar="صانع البوتات">Bot Builder</h3>
+          <p data-en="Configure bots and commands." data-ar="إعداد البوتات والأوامر.">Configure bots and commands.</p>
+          <span class="open-link" data-en="Open section →" data-ar="فتح القسم ←">Open section →</span>
+        </article>
+
+        <article class="tool-card" data-target="security">
+          <div class="tool-icon">🛡️</div>
+          <h3 data-en="Security Center" data-ar="مركز الحماية">Security Center</h3>
+          <p data-en="Review server security settings." data-ar="مراجعة إعدادات حماية السيرفر.">Review server security settings.</p>
+          <span class="open-link" data-en="Open section →" data-ar="فتح القسم ←">Open section →</span>
+        </article>
+
+        <article class="tool-card" data-target="gaming">
+          <div class="tool-icon">🎮</div>
+          <h3 data-en="Gaming Arena" data-ar="ساحة الألعاب">Gaming Arena</h3>
+          <p data-en="Create tournaments and leaderboards." data-ar="إنشاء مسابقات وترتيب اللاعبين.">Create tournaments and leaderboards.</p>
+          <span class="open-link" data-en="Open section →" data-ar="فتح القسم ←">Open section →</span>
+        </article>
+
+        <article class="tool-card" data-target="analytics">
+          <div class="tool-icon">📊</div>
+          <h3 data-en="Analytics" data-ar="الإحصائيات">Analytics</h3>
+          <p data-en="Understand your server activity." data-ar="تحليل نشاط السيرفر.">Understand your server activity.</p>
+          <span class="open-link" data-en="Open section →" data-ar="فتح القسم ←">Open section →</span>
+        </article>
+
+        <article class="tool-card" data-target="templates">
+          <div class="tool-icon">📚</div>
+          <h3 data-en="Template Library" data-ar="مكتبة القوالب">Template Library</h3>
+          <p data-en="Discover server templates." data-ar="اكتشف قوالب السيرفرات.">Discover server templates.</p>
+          <span class="open-link" data-en="Open section →" data-ar="فتح القسم ←">Open section →</span>
+        </article>
+
+      </div>
+
+      <div class="info-panel">
+        <div class="info-icon">✨</div>
+        <div>
+          <h3 data-en="One platform, six tools" data-ar="منصة واحدة وست أدوات">One platform, six tools</h3>
+          <p data-en="Connect Discord to unlock supported server features." data-ar="اربط حساب ديسكورد للوصول إلى الوظائف المدعومة.">
+            Connect Discord to unlock supported server features.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      DISCORD HUB © 2027 · ALL RIGHTS RESERVED
+    </footer>
+
+  </main>
+
+  <!-- LOGIN AND REGISTER MODAL -->
+  <div class="auth-overlay" id="authModal">
+
+    <div class="auth-box">
+
+      <button class="auth-close" id="closeAuth" type="button">×</button>
+
+      <div class="auth-logo">D</div>
+
+      <h2>DISCORD HUB</h2>
+
+      <p data-en="Welcome to your Discord universe"
+         data-ar="مرحباً بك في عالم ديسكورد">
+        Welcome to your Discord universe
+      </p>
+
+      <div class="auth-tabs">
+        <button type="button" id="showLogin" class="auth-tab active"
+          data-en="Login" data-ar="تسجيل الدخول">Login</button>
+
+        <button type="button" id="showRegister" class="auth-tab"
+          data-en="Register" data-ar="إنشاء حساب">Register</button>
+      </div>
+
+      <form id="authForm">
+
+        <label for="authName" id="nameLabel" hidden
+          data-en="Your name" data-ar="اسمك">Your name</label>
+
+        <input
+          type="text"
+          id="authName"
+          placeholder="Your name"
+          autocomplete="name"
+          hidden
+        >
+
+        <label for="authEmail"
+          data-en="Email address" data-ar="البريد الإلكتروني">
+          Email address
+        </label>
+
+        <input
+          type="email"
+          id="authEmail"
+          placeholder="Email address"
+          autocomplete="email"
+          required
+        >
+
+        <label for="authPassword"
+          data-en="Password" data-ar="كلمة المرور">
+          Password
+        </label>
+
+        <input
+          type="password"
+          id="authPassword"
+          placeholder="Password"
+          minlength="6"
+          autocomplete="current-password"
+          required
+        >
+
+        <button type="submit" class="auth-main-btn" id="authSubmit">
+          Login
+        </button>
+
+      </form>
+
+      <p id="authMessage" role="status" aria-live="polite"></p>
+
+      <div class="auth-footer">
+        DISCORD HUB · SECURE ACCOUNT
+      </div>
+
+    </div>
+  </div>
+
+<div class="auth-modal" id="authModal">
+  <div class="auth-box">
+
+    <button id="closeAuth" class="close-auth">✕</button>
+
+    <h2>DISCORD HUB</h2>
+    <p>Welcome to your Discord control center</p>
+
+    <div class="auth-tabs">
+      <button id="showLogin" class="active">Login</button>
+      <button id="showRegister">Register</button>
+    </div>
+
+    <form id="authForm">
+
+      <input
+        id="authName"
+        type="text"
+        placeholder="Your name"
+        hidden
+      >
+
+      <input
+        id="authEmail"
+        type="email"
+        placeholder="Email address"
+        required
+      >
+
+      <input
+        id="authPassword"
+        type="password"
+        placeholder="Password"
+        minlength="6"
+        required
+      >
+
+      <button type="submit" id="authSubmit">
+        Login
+      </button>
+
+      <p id="authMessage" role="status"></p>
+
+    </form>
+  </div>
+</div>
+
+  <div class="toast" id="toast"></div>
+
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
